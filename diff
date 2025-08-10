@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First JavaScript</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f4f4f4;
+        padding-top: 50px;
+    }
+    h1 {
+        color: #333;
+    }
+    button {
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<h1 id="heading">Hello, Blockchain World!</h1>
+<button onclick="toggleText()">Click Me</button>
+
+<script>
+let isOriginal = true;
+
+function toggleText() {
+    const heading = document.getElementById("heading");
+
+    if (isOriginal) {
+        heading.innerHTML = "Welcome to My First JavaScript Code!";
+    } else {
+        heading.innerHTML = "Hello, Blockchain World!";
+    }
+    isOriginal = !isOriginal;
+}
+</script>
+
+</body>
+</html>
